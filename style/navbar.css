@@ -1,0 +1,14 @@
+.logo{
+    display: flex;
+    align-items: center;
+    
+}
+
+.aside{
+    width: 300px;
+    background-color: rgb(32, 32, 32);
+    
+}
+
+
+
