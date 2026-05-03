@@ -1,0 +1,116 @@
+<div class="container">
+    <h1>Banco de Treinos</h1>
+    <div class="infos">
+
+        <div>
+            <input type="text" placeholder="Buscar treino..." id="busca" name="busca" class="pesquisa">
+            <button class="btn busca"><img src="/img/icons/search.png" alt="" height="35px"></button>
+            <a class="btn3" onclick="abrirModal('abrir')">Adicionar</a>
+        </div>
+        <div class="corpo op2">
+            <select name="" id="">
+                <option value="">Todos os Treinos</option>
+                <option value="">Peito</option>
+                <option value="">Costas</option>
+                <option value="">Pernas</option>
+                <option value="">Ombros</option>
+                <option value="">Braços</option>
+                <option value="">Abdômen</option>
+            </select>
+        </div>
+        <div>
+            <div>
+                <div class="tabela">
+                    <table>
+                        <thead>
+                            <th></th>
+                            <th>NOME</th>
+                            <th>NÍVEL</th>
+                            <th>Descrição</th>
+                            <th>TRABALHA</th>
+                            <th>AÇÃO</th>
+                        </thead>
+                        <tbody>
+                            <td><img src="/img/image.png" alt="" class="representacao"></td>
+                            <td>Agachamento</td>
+                            <td>Intermediário</td>
+                            <td>Exercicio para fortalecer os músculos das pernas</td>
+                            <td>Abdômen</td>
+                            <td><a class="barrinha" href="">></a></td>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+</div>
+
+<div class="overlay" id="modal">
+    <div class="formulario_div op2">
+        <h2>Novo Exercício</h2>
+        <br>
+        <form action="">
+            <table>
+                <tr>
+                    <td rowspan="2">
+                        <label for="video">Vídeo Demonstrativo</label><br>
+                        <div class="custom-upload">
+                            <input type="file" id="video-demonstrativo" hidden>
+                            <label for="video-demonstrativo">
+                                <img src="/img/icons/upload.png" alt="Upload" height="50px">
+                                <span style="color: #888; margin-top: 10px; font-size: 14px;">Clique para
+                                    carregar</span>
+                            </label>
+                        </div>
+                    </td>
+                    <td>
+                        <label for="nome">Nome do Exercício</label><br>
+                        <input type="text" placeholder="Nome do exercício" id="nome" name="nome">
+                        </label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="descricao">Descrição</label><br>
+                        <textarea name="descricao" id="descricao" class="txtarea"
+                            placeholder="Descrição do exercício"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="miniatura">Miniatura</label><br>
+                        <div class="custom-upload">
+                            <input type="file" id="miniatura" hidden>
+                            <label for="miniatura" class="btn-estilizado">
+                                <img src="/img/icons/upload.png" alt="Upload" height="50px">
+                                   <span style="color: #888; margin-top: 10px; font-size: 14px;">Clique para carregar</span>
+                            </label>
+                            </label>
+                        </div>
+                    </td>
+                    <td>
+                        <label for="grupoMuscular">Grupo Muscular</label><br>
+                        <select id="grupoMuscular" name="grupoMuscular">
+                            <option value="peito">Peito</option>
+                            <option value="costas">Costas</option>
+                            <option value="pernas">Pernas</option>
+                            <option value="ombros">Ombros</option>
+                            <option value="bracos">Braços</option>
+                            <option value="abdomen">Abdômen</option>
+                        </select>
+                    </td>
+                </tr>
+
+            </table>
+            <div>
+                <a class="btn2" type="submit">Salvar Exercício</a>
+                <a class="btn3" type="button" onclick="abrirModal('fechar')">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>

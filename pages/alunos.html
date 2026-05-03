@@ -1,27 +1,160 @@
 <div class="container">
     <h1>Seus Alunos</h1>
     <div class="infos">
-        <a href="" class="btn1">+ Novo Aluno</a>
+        <a onclick="abrirModal('abrir')" class="btn2">+ Novo Aluno</a>
         <div>
             <div class="tabela">
-            <table>
-            <thead>
-                <th>NOME</th>
-                <th>STATUS</th>
-                <th>OBJETIVO</th>
-                <th>AÇÂO</th>
-            </thead>
-            <tbody>
-                <td>Victor</td>
-                <td>Ativo</td>
-                <td>Hipertrofia</td>
-                <td><a class="barrinha">></a></td>
-            </tbody>
-        </table>
-        </div>
+                <table>
+                    <thead>
+                        <th>NOME</th>
+                        <th>STATUS</th>
+                        <th>OBJETIVO</th>
+                        <th>AÇÂO</th>
+                    </thead>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                    <tbody>
+                        <td>Victor</td>
+                        <td>Ativo</td>
+                        <td>Hipertrofia</td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+                </table>
+            </div>
         </div>
     </div>
-    
-        
-    
+
+    <div class="overlay" id="modal">
+        <div class="formulario_div">
+            <h2>Novo Aluno</h2>
+            <br>
+            <form action="">
+                <table>
+                    <tr>
+                        <td colspan="2">
+                            <label for="nome">Nome completo</label><br>
+                            <input type="text" placeholder="Nome completo" id="nome" name="nome">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="dataNascimento">Data de Nascimento</label><br>
+                            <input type="date" id="dataNascimento" name="dataNascimento">
+                        </td>
+                        <td>
+                            <label for="documento">Documento</label><br>
+                            <input type="text" placeholder="Documento" id="documento" name="documento">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <label for="objetivo">Objetivo</label><br>
+                            <select id="objetivo" name="objetivo">
+                                <option value="hipertrofia">Hipertrofia</option>
+                                <option value="emagrecimento">Emagrecimento</option>
+                                <option value="definicao">Definição</option>
+                                <option value="saude">Saúde</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <label for="genero">Gênero</label><br>
+                            <select id="genero" name="genero">
+                                <option value="masculino">Masculino</option>
+                                <option value="feminino">Feminino</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                    </tr>
+
+                    </td>
+
+                    <tr>
+                        <td>
+
+                            <label for="rua">Rua</label><br>
+                            <input type="text" placeholder="Rua" id="rua" name="rua">
+                        </td>
+                        <td>
+                            <label for="numero">Número</label><br>
+                            <input type="number" placeholder="Número">
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="cep">CEP</label><br>
+                            <input type="text" placeholder="CEP" id="cep" name="cep">
+                        </td>
+                        <td>
+                            <label for="bairro">Bairro</label><br>
+                            <input type="text" placeholder="Bairro" id="bairro" name="bairro">
+                        </td>
+                    </tr>
+                    <td colspan="2">
+                        <label for="plano">Selecionar Plano</label><br>
+                        <select id="plano" name="plano">
+                            <option value="basico">Básico</option>
+                            <option value="premium">Premium</option>
+                            <option value="gold">Gold</option>
+                        </select>
+
+                    </td>
+                </table>
+                <div>
+                    <a class="btn2" type="submit">Salvar</a>
+                    <a class="btn3" type="button" onclick="abrirModal('fechar')">Cancelar</a>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+
 </div>

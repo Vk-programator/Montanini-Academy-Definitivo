@@ -1,6 +1,6 @@
-function carregarPagina(pagina){
+function carregarPagina(pagina) {
     const conteudo = document.getElementById('page');
-    
+
     fetch(`pages/${pagina}.html`)
         .then(response => response.text())
         .then(html => {
@@ -10,5 +10,15 @@ function carregarPagina(pagina){
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    carregarPagina('dashboard'); 
+    carregarPagina('dashboard');
 });
+
+function abrirModal(op) {
+    overlay = document.getElementById("modal");
+    if (op == "abrir") {
+        overlay.classList.add('active');
+    }
+    if (op == "fechar") {
+        overlay.classList.remove('active')
+    }
+}

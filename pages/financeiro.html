@@ -1,0 +1,93 @@
+<div class="container">
+    <div class="cabec">
+        <h1>Financeiro</h1>
+        <a onclick="abrirModal('abrir')" class="btn2">+ Nova transação</a>
+    </div>
+    <div class="infos">
+        <div>
+            <div class="card">
+                <h3>Entradas</h3>
+                <h1 class="p1"><img src="/img/icons/triangle.png" alt="" height="30px"> 255</h1>
+            </div>
+            <div class="card">
+                <h3>Saídas</h3>
+                <h1 class="p2"><img src="/img/icons/down.png" alt="" height="30px"> 100</h1>
+            </div>
+            <div class="card">
+                <h3>Saldo</h3>
+                <h1 class="p3"><img src="/img/icons/wallet.png" alt="" height="30px">R$890</h1>
+            </div>
+            <div class="card">
+                <h3>Pendente</h3>
+                <h1 class="p4"><img src="/img/icons/exclamation.png" alt="" height="30px">100</h1>
+            </div>
+        </div>
+
+        <div>
+            <div class="tabela">
+                <table>
+                    <thead>
+                        <th>DATA</th>
+                        <th>DESCRIÇÃO</th>
+                        <th>VALOR</th>
+                        <th>TIPO</th>
+                        <th>AÇÂO</th>
+                    </thead>
+                    <tbody>
+                        <td>01/10/2024</td>
+                        <td>Mensalidade - Carlos Silva</td>
+                        <td>R$150,00</td>
+                        <td><img src="/img/icons/triangle.png" alt="" height="20px"></td>
+                        <td><a class="barrinha" href="">></a></td>
+                    </tbody>
+
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="modal">
+    <div class="formulario_div compacto">
+        <h2>Nova Transação</h2>
+        <br>
+        <form action="">
+            <table>
+                <tr>
+                    <td colspan="2">
+                        <label for="tipo">Tipo</label>
+                        <select name="tipo" id="tipo">
+                            <option value="entrada">Entrada</option>
+                            <option value="saida">Saída</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label for="descricao">Descrição</label><br>
+                        <input type="text" placeholder="Descrição da transação" id="descricao" name="descricao">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="valor">Valor(R$)</label>
+                        <input type="number" placeholder="Valor da transação" id="valor" name="valor" step="0.01">
+                    </td>
+                    <td>
+                        <label for="categoria">Categoria</label>
+                        <select name="categoria" id="categoria">
+                            <option value="aluguel">Aluguel</option>
+                            <option value="salario">Salário</option>
+                            <option value="material">Mensalidade</option>
+                            <option value="outros">Outros</option>
+                        </select>
+                    </td>
+
+                </tr>
+            </table>
+            <div>
+                <a class="btn2" type="submit">Salvar</a>
+                <a class="btn3" type="button" onclick="abrirModal('fechar')">Cancelar</a>
+            </div>
+    </div>
+</div>

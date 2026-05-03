@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
-    <link rel="stylesheet" href="style/navbar.css"/>
-    <link rel="stylesheet" href="style/pages.css"/>
+    <link rel="stylesheet" href="style/navbar.css" />
+    <link rel="stylesheet" href="style/pages.css" />
     <script src="script/script.js"></script>
 </head>
+
 <body>
-        <div class="conteiner">
+    <div class="conteiner">
         <aside class="aside">
             <div class="logo">
                 <img src="img/logo.png" height="70px">
@@ -19,28 +21,30 @@
             <div class="content">
                 <a onclick="carregarPagina('dashboard')"><img src="img/icons/dashboard.png" alt="">Dashboard</a>
                 <a onclick="carregarPagina('alunos')"><img src="img/icons/user.png" alt="">Alunos</a>
-                <a href=""><img src="img/icons/calendar.png" alt="">Agenda</a>
-                <a href=""><img src="img/icons/notes.png" alt="">Avaliação Física</a>
-                <a href=""><img src="img/icons/dollar.png" alt="">Financeiro</a>    
+                <a onclick="carregarPagina('agenda')"><img src="img/icons/calendar.png" alt="">Agenda</a>
+                <a onclick="carregarPagina('avaliacao_fisica')"><img src="img/icons/notes.png" alt="">Avaliação Física</a>
+                <a onclick="carregarPagina('financeiro')"><img src="img/icons/dollar.png" alt="">Financeiro</a>
             </div>
             <hr>
             <h3>Bibliotecas</h3>
             <div class="content">
-                <a href=""><img src="img/icons/weight.png" alt="">Treinos</a>
-                <a href=""><img src="img/icons/healty.png" alt="">Nutrição</a>
-                <a href=""><img src="img/icons/exercise.png" alt="">Banco de Treinos</a>   
+                <a onclick="carregarPagina('treino')"><img src="img/icons/weight.png" alt="">Treinos</a>
+                <a onclick="carregarPagina('nutricao')"><img src="img/icons/healty.png" alt="">Nutrição</a>
+                <a onclick="carregarPagina('banco_treinos')"><img src="img/icons/exercise.png" alt="">Banco de
+                    Treinos</a>
             </div>
             <hr>
             <div class="content">
-                <a href=""><img src="img/icons/config.png" alt="">Configurações</a>
+                <a onclick="carregarPagina('config')"><img src="img/icons/config.png" alt="">Configurações</a>
             </div>
-            <hr>
+            
         </aside>
-        
+
         <div id="page">
 
         </div>
     </div>
-    
+
 </body>
+
 </html>
